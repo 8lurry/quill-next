@@ -40,10 +40,10 @@
     "typescript": "^5.0.0",
     "vite": "^5.0.0",
     "vue-tsc": "^2.0.0",
-    "quill": "workspace:^2025.12.1"
+    "quill": "workspace:*"
   },
   "peerDependencies": {
     "vue": "^3.4.0",
-    "quill": "workspace:^2025.12.1"
+    "quill": "workspace:*"
   }
 }

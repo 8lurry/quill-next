@@ -1,2 +1,20 @@
+resolvePeersFromWorkspaceRoot: true
+
 packages:
   - 'packages/*'
+
+overrides:
+  playwright: 1.49.0
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - es5-ext
+  - esbuild
+  - highlight.js
+
+allowBuilds:
+  '@parcel/watcher': true
+  es5-ext: true
+  esbuild: true
+  highlight.js: false
+  unrs-resolver: true

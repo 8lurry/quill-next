@@ -9,11 +9,13 @@
   "homepage": "https://quill-next.diverse.space/",
   "main": "dist/quill.js",
   "type": "module",
+  "peerDependencies": {
+    "parchment": "https://github.com/8lurry/parchment/releases/download/2026.12.1/parchment-2026.12.1.tgz"
+  },
   "dependencies": {
     "@quill-next/delta-es": "^5.2.12",
     "eventemitter3": "^5.0.4",
-    "lodash-es": "^4.18.1",
-    "parchment": "https://github.com/8lurry/parchment/releases/download/2026.8.3/parchment-2026.8.3.tgz"
+    "lodash-es": "^4.18.1"
   },
   "devDependencies": {
     "@babel/cli": "^7.29.7",

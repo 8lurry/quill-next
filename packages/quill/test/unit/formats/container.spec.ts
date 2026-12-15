@@ -808,9 +808,6 @@ describe('constainer formats', () => {
               video: '#',
             },
             {
-              classes: {
-                'ql-video': true,
-              },
               container: [
                 {
                   action: 'REUSE',

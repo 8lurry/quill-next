@@ -5,6 +5,9 @@
 !.gitignore
 !.github
 
+pnpm-lock.yaml
+.npmrc
+
 node_modules
 
 test-results/
